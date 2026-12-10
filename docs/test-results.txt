@@ -1,0 +1,52 @@
+TAP version 13
+# Subtest: Исходные 12 задач
+ok 1 - Исходные 12 задач
+  ---
+  duration_ms: 2.771483
+  type: 'test'
+  ...
+# Subtest: Фильтры преподавателя
+ok 2 - Фильтры преподавателя
+  ---
+  duration_ms: 0.903345
+  type: 'test'
+  ...
+# Subtest: Поиск без учёта регистра и пробелов
+ok 3 - Поиск без учёта регистра и пробелов
+  ---
+  duration_ms: 0.333678
+  type: 'test'
+  ...
+# Subtest: Пустой результат
+ok 4 - Пустой результат
+  ---
+  duration_ms: 0.170985
+  type: 'test'
+  ...
+# Subtest: Пустое название отклоняется
+ok 5 - Пустое название отклоняется
+  ---
+  duration_ms: 0.388569
+  type: 'test'
+  ...
+# Subtest: Создание записи
+ok 6 - Создание записи
+  ---
+  duration_ms: 0.94436
+  type: 'test'
+  ...
+# Subtest: Состояния из dataset
+ok 7 - Состояния из dataset
+  ---
+  duration_ms: 0.553191
+  type: 'test'
+  ...
+1..7
+# tests 7
+# suites 0
+# pass 7
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 118.97363
